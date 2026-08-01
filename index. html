@@ -414,4 +414,315 @@
 
 
 </body>
+</html>        center/cover;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    }
+
+    /* FEATURES */
+    .features {
+      background: white;
+      padding: 80px 7%;
+      text-align: center;
+    }
+
+    .features h2 {
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .features-subtitle {
+      color: #777;
+      margin-bottom: 50px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .feature-card {
+      padding: 35px 25px;
+      border-radius: 20px;
+      background: #faf8f4;
+      transition: 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    }
+
+    .feature-icon {
+      font-size: 45px;
+      margin-bottom: 20px;
+    }
+
+    .feature-card h3 {
+      margin-bottom: 12px;
+    }
+
+    .feature-card p {
+      color: #777;
+      line-height: 1.6;
+    }
+
+    /* HOW IT WORKS */
+    .how {
+      padding: 80px 7%;
+      text-align: center;
+    }
+
+    .how h2 {
+      font-size: 38px;
+      margin-bottom: 50px;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .step {
+      background: white;
+      padding: 35px;
+      border-radius: 20px;
+    }
+
+    .step-number {
+      width: 50px;
+      height: 50px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: #8b5e3c;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #29251f;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+
+    footer p {
+      color: #cfcfcf;
+      font-size: 14px;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+
+      .hero {
+        flex-direction: column;
+        padding: 50px 5%;
+        text-align: center;
+      }
+
+      .hero-text h1 {
+        font-size: 40px;
+      }
+
+      .hero-text p {
+        font-size: 16px;
+      }
+
+      .hero-image {
+        width: 100%;
+        min-height: 350px;
+      }
+
+      .feature-grid,
+      .steps {
+        grid-template-columns: 1fr;
+      }
+
+      .features h2,
+      .how h2 {
+        font-size: 30px;
+      }
+
+      nav {
+        padding: 15px 5%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+    <div class="logo">RoomGlow AI ✨</div>
+
+    <a href="#features">Features</a>
+  </nav>
+
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+
+      <h1>
+        Transform Your Room
+        <span>With AI</span>
+      </h1>
+
+      <p>
+        Upload a photo of your room and discover beautiful
+        décor ideas, stunning color combinations and
+        personalized design inspiration.
+      </p>
+
+      <a href="#features" class="main-btn">
+        Start Designing →
+      </a>
+
+    </div>
+
+
+    <div class="hero-image"></div>
+
+  </section>
+
+
+  <!-- FEATURES -->
+
+  <section class="features" id="features">
+
+    <h2>Design Your Dream Space</h2>
+
+    <p class="features-subtitle">
+      Simple tools to help you create a beautiful home.
+    </p>
+
+
+    <div class="feature-grid">
+
+      <div class="feature-card">
+
+        <div class="feature-icon">📸</div>
+
+        <h3>Upload Your Room</h3>
+
+        <p>
+          Upload a photo of your bedroom,
+          living room or any space you want
+          to redesign.
+        </p>
+
+      </div>
+
+
+      <div class="feature-card">
+
+        <div class="feature-icon">🎨</div>
+
+        <h3>Find Perfect Colors</h3>
+
+        <p>
+          Discover beautiful color combinations
+          that match your room and personal style.
+        </p>
+
+      </div>
+
+
+      <div class="feature-card">
+
+        <div class="feature-icon">✨</div>
+
+        <h3>AI Room Makeover</h3>
+
+        <p>
+          Get creative décor inspiration and
+          transform your space with intelligent
+          design ideas.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- HOW IT WORKS -->
+
+  <section class="how">
+
+    <h2>How RoomGlow AI Works</h2>
+
+
+    <div class="steps">
+
+      <div class="step">
+
+        <div class="step-number">1</div>
+
+        <h3>Upload</h3>
+
+        <p>
+          Upload a clear photo of your room.
+        </p>
+
+      </div>
+
+
+      <div class="step">
+
+        <div class="step-number">2</div>
+
+        <h3>Customize</h3>
+
+        <p>
+          Choose your preferred style,
+          colors and room type.
+        </p>
+
+      </div>
+
+
+      <div class="step">
+
+        <div class="step-number">3</div>
+
+        <h3>Design</h3>
+
+        <p>
+          Get beautiful ideas to transform
+          your space.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <h3>RoomGlow AI ✨</h3>
+
+    <p>
+      Smart ideas for beautiful spaces.
+    </p>
+
+  </footer>
+
+
+</body>
 </html>
